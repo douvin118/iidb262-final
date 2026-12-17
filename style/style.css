@@ -432,6 +432,7 @@ body {
 		justify-content: flex-start;
 		align-items: center;
 		pointer-events: auto;
+		overflow: visible;
 	}
 
 	.line-charcoal-text .main {
