@@ -377,7 +377,8 @@ body {
 
 	.poster {
 		width: 100%;
-		min-height: 100dvh;
+		aspect-ratio: auto;
+		height: auto;
 		grid-template-columns: 1fr;
 		grid-template-rows: auto auto auto;
 		box-shadow: none;
@@ -389,6 +390,8 @@ body {
 		display: flex;
 		flex-direction: column;
 		overflow: visible;
+		height: auto;
+		aspect-ratio: auto;
 	}
 
 	.header div {
@@ -398,6 +401,7 @@ body {
 		width: 100%;
 		height: auto;
 		padding: 1.2rem 1.5rem;
+		min-height: 0;
 		transform: none;
 		white-space: normal;
 	}
@@ -432,7 +436,8 @@ body {
 		justify-content: flex-start;
 		align-items: center;
 		pointer-events: auto;
-		line-height: 1;
+		line-height: 1.1;
+		min-height: 100px;
 	}
 
 	.line-charcoal-text .main {
