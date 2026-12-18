@@ -656,7 +656,8 @@ body {
 		pointer-events: auto;
 	}
 	.line-charcoal-text .main {
-		font-size: 130px;
+		margin: 0;
+		font-size: 110px;
 		color: var(--paper);
 		line-height: 1;
 	}
