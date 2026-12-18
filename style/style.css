@@ -648,7 +648,7 @@ body {
 	.line-charcoal-text {
 		grid-column: 1 / 3;
 		grid-row: 2;
-		min-height: 240px;
+		min-height: 180px;
 		background: var(--charcoal);
 		justify-content: flex-start;
 		align-items: center;
